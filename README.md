@@ -2,7 +2,7 @@
 
 A cosy, interactive 3D Christmas tree you decorate in the browser.
 
-**Play it here:** https://andy1117sqy-cpu.github.io/deck-the-tree/
+**Play it here:** https://andy1117amadeus.github.io/deck-the-tree/
 
 ## What you can do
 
